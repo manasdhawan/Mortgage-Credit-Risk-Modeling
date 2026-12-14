@@ -1,0 +1,11 @@
+*.xlsx
+*.xls
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+.DS_Store
+# Keep generated outputs local unless explicitly reviewed.
+*.csv
+!results/*.csv
+data_audit.json
