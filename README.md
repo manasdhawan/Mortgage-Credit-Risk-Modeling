@@ -25,6 +25,10 @@ Lower is better. The historical benchmark wins under the primary selection metri
 - [Model comparison](results/leaderboard.csv), [validation folds](results/folds.csv), [calibration](results/calibration.csv), and [state-level results](results/by_starting_state.csv).
 - [Requirements](requirements.txt): pinned Python dependencies.
 
+## Data availability
+
+The loan-level data were obtained through the Bloomberg Terminal and are not publicly distributed with this project because of applicable third-party licensing restrictions. The original workbook is retained separately and is excluded from Git. See [Data availability](DATA_AVAILABILITY.md) for the source, access limitations and reproducibility details.
+
 ## Reproduce the study
 
 The original workbook, `COLT_All_22_Months.xlsx`, contains 22 monthly snapshots (November 2024–August 2026). It is intentionally excluded from version control. If authorized to use the workbook, place a local copy next to the notebook.
